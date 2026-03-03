@@ -1,0 +1,12 @@
+# 排除 parquet 原始資料
+impossible_questions/
+impossible_questions/*
+
+# 排除 virtual environment
+analysis/
+analysis/*
+
+# 一般常見忽略項
+*.pyc
+__pycache__/
+*.log
